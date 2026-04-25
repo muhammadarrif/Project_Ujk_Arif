@@ -2,7 +2,7 @@
 
 Nama        : Muhammad Arif Nugroho  
 NIM         : 220103098
-Kelas       : TI 2022  
+Kelas       : TI22A3  
 Prodi       : S1 Teknik Informatika 
 
 Sistem Manajemen Data Mahasiswa merupakan sistem berbasis web yang digunakan untuk mengelola data mahasiswa secara terstruktur dan terintegrasi. Sistem ini memungkinkan pengguna untuk melakukan pengolahan data seperti menambah, mengubah, menghapus, dan menampilkan data mahasiswa. Data yang dikelola meliputi NIM, nama lengkap, alamat, dan program studi. 

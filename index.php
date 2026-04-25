@@ -70,6 +70,13 @@
                 Data Mahasiswa
             </div>
             <div class="card-body">
+
+            <div class="card-body">
+
+    <!-- MENU TAMBAHAN -->
+    <a href="matakuliah.php" class="btn btn-info mb-3">Data Matakuliah</a>
+
+
                 <!-- Button trigger modal -->
                 <button type="button" class="btn btn-success mb-3" data-bs-toggle="modal" data-bs-target="#modalTambah">
                     Tambah Data
